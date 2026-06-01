@@ -1,0 +1,6 @@
+{
+  "name": "Dhan Option Bot",
+  "description": "Algorithmic Options buying bot with live volatility and Greek calculations, real-time momentum trade execution, trailing profit targets, automatic stop-loss, and external instance sync via REST API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
